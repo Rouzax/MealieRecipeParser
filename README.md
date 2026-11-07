@@ -71,6 +71,16 @@ See the [examples](examples/) folder for real input/output pairs.
 !!! note
     The `/image` mode (food photo generation) requires an LLM with image generation capabilities.
 
+## Importing into Mealie
+
+There are two ways to get the JSON into Mealie. Both create a new recipe.
+
+**Paste it.** In Mealie, choose *Create recipe*, then *Import from HTML or JSON*, and paste the JSON (without the ```` ```json ```` fence). Tick *Import original keywords as tags* and *Import original categories* to keep the tags and categories. Every ingredient line arrives as plain text, not linked to a food, and the `tool` list is dropped, because Mealie's schema.org importer has no field for it.
+
+**Import it already linked (Mealie 3.30 or later).** Save the JSON to a file and run `import-json` from the companion tool mealie-recipe-linker. It links each ingredient line whose food and unit already exist in your Mealie database, keeps the step sections, tags, categories and tools, and leaves every other line as text for linking later. It refuses tags, categories or tools your Mealie does not have yet, rather than letting Mealie create them. Start with `--dry-run` to see what it would create.
+
+Either way, `recipeCuisine`, `suitableForDiet` and `nutrition` are not stored, because Mealie has no field for them. The `keuken` and `dieet` tags carry the same information.
+
 ## How It Works
 
 The system prompt defines the modes and output rules. The reference files contain the detailed rules for each aspect of recipe parsing:
