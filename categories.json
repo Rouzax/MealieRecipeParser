@@ -214,7 +214,11 @@
         "hapjes",
         "fingerfood",
         "party bites",
-        "canapé"
+        "canapé",
+        "crostini",
+        "bruschetta",
+        "toastjes",
+        "amuse"
       ],
       "then": "Borrelhapjes"
     },
@@ -263,5 +267,5 @@
       "then": "Bijgerecht"
     }
   ],
-  "selection_policy": "Selecteer 1..3 categorieën op basis van keyword_rules matches en priority_groups volgorde. Max 3. Als niets matcht: fallback. Heuristiek: dal/dahl/daal/tarka/tadka/peyaj -> Bijgerecht (tenzij expliciet hoofdgerecht)."
+  "selection_policy": "Selecteer 1..3 categorieën op basis van keyword_rules matches en priority_groups volgorde. Max 3. Als niets matcht: fallback. Een keyword telt alleen als het zegt wat het gerecht ís, niet waar het op of mee geserveerd wordt: 'brioche met steak tartare' is geen Brood en 'salade met croutons' geen Brood; hapjes op brood, toast of crostini zijn Borrelhapjes (of Voorgerecht). Heuristiek: dal/dahl/daal/tarka/tadka/peyaj -> Bijgerecht (tenzij expliciet hoofdgerecht)."
 }
