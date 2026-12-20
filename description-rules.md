@@ -29,4 +29,8 @@ Geen persoonlijke verhalen of anekdotes.
 
 ## Taal
 - `description` moet **volledig Nederlands** zijn.
+- Schrijf gewoon, alledaags Nederlands, zoals je het gerecht aan tafel zou omschrijven.
+- Vermijd recensietaal en letterlijke vertalingen uit het Engels:
+  - niet "met een pittige toets" of "met een pittige ondertoon", wel "een beetje pittig"
+  - niet "een diepe smaak", wel "een volle smaak"
 - Als de bron description (deels) Engels/anders is: vertaal en herschrijf volgens deze regels.
