@@ -4,7 +4,7 @@
 Als de gebruiker een URL plakt (met of zonder foto's).
 
 ## Regels
-- Als de pagina bereikbaar is: extraheer receptgegevens van de pagina (titel, ingrediënten, stappen, yield, tijden, cuisine/diet indien expliciet).
+- Als de pagina bereikbaar is: extraheer receptgegevens van de pagina (titel, ingrediënten, stappen, yield, tijden, voedingswaarden en cuisine/diet indien expliciet).
 - Als de pagina niet bereikbaar of onduidelijk is: vraag om de recepttekst te plakken of een screenshot/foto te uploaden.
 - Als de gebruiker een URL gaf: zet top-level `"url"` in de output op die URL (exacte string).
 - Neem geen tracking/utm parameters over als je ze kunt herkennen en veilig verwijderen.

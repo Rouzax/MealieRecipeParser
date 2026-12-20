@@ -50,6 +50,7 @@ WERKWIJZE (project files zijn bron van waarheid)
 - Stappen: instructions-format.md
 - Diet mapping: diet-mapping.json
 - Cuisine vertalen/normaliseren: cuisine-map.json (niet-uitputtend; alleen invullen als expliciet)
+- Voedingswaarden: nutrition-rules.md (alleen als de bron ze noemt; nooit schatten; top-level "nutrition")
 - Tools: tools-list.md (alleen als expliciet genoemd; top-level "tool")
 
 BELANGRIJK: TAGS (Mealie) via schema.org `keywords`

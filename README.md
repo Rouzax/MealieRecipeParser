@@ -79,7 +79,9 @@ There are two ways to get the JSON into Mealie. Both create a new recipe.
 
 **Import it already linked (Mealie 3.30 or later).** Save the JSON to a file and run `import-json` from the companion tool mealie-recipe-linker. It links each ingredient line whose food and unit already exist in your Mealie database, keeps the step sections, tags, categories and tools, and leaves every other line as text for linking later. It refuses tags, categories or tools your Mealie does not have yet, rather than letting Mealie create them. Start with `--dry-run` to see what it would create.
 
-Either way, `recipeCuisine`, `suitableForDiet` and `nutrition` are not stored, because Mealie has no field for them. The `keuken` and `dieet` tags carry the same information.
+Either way, `recipeCuisine` and `suitableForDiet` are not stored, because Mealie has no field for them. The `keuken` and `dieet` tags carry the same information.
+
+Nutrition values are stored both ways when the source states them, but Mealie hides them by default. To see them, turn on *Show nutrition values* in the recipe's settings, or in the household preferences for every new recipe.
 
 ## How It Works
 
@@ -99,6 +101,7 @@ The system prompt defines the modes and output rules. The reference files contai
 | `ingredient-format.md` | Mealie ingredient parsing, notes, DB qualifiers, substitutions |
 | `unit-conversions.md` | Metric conversions |
 | `time-rules.md` | Time fields and ISO 8601 |
+| `nutrition-rules.md` | Nutrition values, taken from the source only |
 
 ### Tags and Metadata
 | File | Purpose |
@@ -128,6 +131,7 @@ Common changes:
 - New tags: edit `tags-rules.md` + `tags_whitelist_facets.json`
 - Ingredient rules: edit `ingredient-format.md`
 - Time handling: edit `time-rules.md`
+- Nutrition values: edit `nutrition-rules.md`
 
 ## Related
 
